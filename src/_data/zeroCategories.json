@@ -1,0 +1,22 @@
+[
+  {
+    "image": "https://zerolifestyle.co/cdn/shop/files/smartwatches_2_85x85.webp?v=1758197934",
+    "text": "Smart Watches",
+    "route": "/products/category/smart-watches"
+  },
+  {
+    "image": "https://zerolifestyle.co/cdn/shop/files/new-launch_85x85.webp?v=1758197934",
+    "text": "New Launch",
+    "route": "/products"
+  },
+  {
+    "image": "https://zerolifestyle.co/cdn/shop/files/headphone_85x85.webp?v=1758197934",
+    "text": "Headphone",
+    "route": "/products/category/headphones"
+  },
+  {
+    "image": "https://zerolifestyle.co/cdn/shop/files/earbuds_d67c1f20-fbeb-4e47-abf2-fb78889efa40_85x85.webp?v=1758197934",
+    "text": "Earbuds",
+    "route": "/products/category/earbuds"
+  }
+]

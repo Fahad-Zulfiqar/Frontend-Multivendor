@@ -1,0 +1,119 @@
+[
+  {
+    "index": 0,
+    "href": "/pages/year-end-sale",
+    "gradient": "linear-gradient(to bottom, #FF0000, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/gifting-web_1.webp?v=1771077509&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/gifting-mob_1.webp?v=1771077517&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/gifting-web_1.webp?v=1771077509&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 1,
+    "href": "/products/thunder-speaker",
+    "gradient": "linear-gradient(to bottom, #A020F0, #fff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/desktop_jpg.webp?v=1770553001&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/mobile_14c8e4ce-c2e8-4058-9229-2724056228e0.webp?v=1770553022&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/desktop_jpg.webp?v=1770553001&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 2,
+    "href": "/pages/vision-2026",
+    "gradient": "linear-gradient(to bottom, #A020F0, #fff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/outlet-banner-2_490cd0ce-bc0b-4559-938d-5fd247014446.webp?v=1769856078&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/outlet-banner-mob.webp?v=1769250033&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/outlet-banner-2_490cd0ce-bc0b-4559-938d-5fd247014446.webp?v=1769856078&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 3,
+    "href": "/products/fusion-earbuds",
+    "gradient": "linear-gradient(to bottom, #1a202c, #fff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/desktop_1_2a244230-fdb3-4e46-94d6-1666c5d3d202.webp?v=1770125937&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/mobile_8.webp?v=1770125936&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/desktop_1_2a244230-fdb3-4e46-94d6-1666c5d3d202.webp?v=1770125937&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 4,
+    "href": "/products/terra-fit-smart-watch",
+    "gradient": "linear-gradient(to bottom, #618c01, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/desktop_385963fc-4029-47d3-9f7d-e78d0eeef3be.webp?v=1767008037&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/mobile.webp?v=1767008037&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/desktop_385963fc-4029-47d3-9f7d-e78d0eeef3be.webp?v=1767008037&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 5,
+    "href": "/products/aero-earbuds",
+    "gradient": "linear-gradient(to bottom, #c20000, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/desktop_7.webp?v=1766152578&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/mobile_7.webp?v=1766152578&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/desktop_7.webp?v=1766152578&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 6,
+    "href": "/collections/secret-500",
+    "gradient": "linear-gradient(to bottom, #ffbb00, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/year-end-banner.webp?v=1765453400&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/year-end-banner-mob.webp?v=1765453320&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/year-end-banner.webp?v=1765453400&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "3000",
+      "height": "1154"
+    }
+  },
+  {
+    "index": 7,
+    "href": "/products/navigator-smartwatch",
+    "gradient": "linear-gradient(to bottom, #ff6200, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/desktop_4.webp?v=1764338005&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/mobile_4.webp?v=1764337998&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/desktop_4.webp?v=1764338005&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  },
+  {
+    "index": 8,
+    "href": "/products/zenith-headphones",
+    "gradient": "linear-gradient(to bottom, #733326, #ffffff)",
+    "desktopImage": "https://zerolifestyle.co/cdn/shop/files/zenioth_desktop_copy_196c8dd4-b3de-435b-8f3a-fd92bfe07b45.webp?v=1759128844&width=1920",
+    "mobileImage": "https://zerolifestyle.co/cdn/shop/files/zenioth_phone_copy_5effd2af-2017-4ca6-9e95-f1ec3f9c122a.webp?v=1759128844&width=600",
+    "fallbackImage": "https://zerolifestyle.co/cdn/shop/files/zenioth_desktop_copy_196c8dd4-b3de-435b-8f3a-fd92bfe07b45.webp?v=1759128844&width=1920",
+    "alt": "",
+    "dimensions": {
+      "width": "2600",
+      "height": "1000"
+    }
+  }
+]
